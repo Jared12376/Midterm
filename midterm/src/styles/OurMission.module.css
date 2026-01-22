@@ -1,0 +1,19 @@
+
+.hero1 {
+    text-align: center;
+    position: relative;
+}
+
+.backgroundImg {
+    width: 1200px;
+}
+
+.overlay1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    color: white;
+    background-color: black;
+    width: 100vw;
+}
+
