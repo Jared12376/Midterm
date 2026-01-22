@@ -1,4 +1,3 @@
-
 import styles from '../styles/OurMission.module.css'
 import background1 from '../assets/assets_cozy_tea/background.jpg'
 function OurMission() {

@@ -11,7 +11,13 @@ nav {
     height: 50px;
 }
 
-.navLinks {
+.navButton {
+    background-color: black;
+    border: 0;
+    display: none
+}
+
+.toggledMenu, .notToggledMenu {
     list-style: none;
     display: flex;
     gap: 30px;
@@ -20,3 +26,36 @@ nav {
 .linkText {
     color: white;
 }
+
+@media screen and (max-width: 550px) {
+    .toggledMenu {
+        display: flex;
+        flex-direction: column;
+        align-items: end;
+    }
+
+    .notToggledMenu {
+        display: none;
+    }
+
+    .navButton {
+        display: inline;
+    }
+
+    .toggleContainer {
+        display: flex;
+        flex-direction: column;
+        align-items: end;
+    }
+}
+
+@media screen and (max-width: 330px) {
+    nav {
+        flex-direction: column;
+    }
+
+    .toggleContainer, .toggledMenu {
+        align-items: start;
+    }
+}
+

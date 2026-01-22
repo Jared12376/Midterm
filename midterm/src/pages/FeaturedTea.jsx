@@ -1,4 +1,3 @@
-
 import styles from '../styles/FeaturedTea.module.css'
 import berryBlitz from '../assets/assets_cozy_tea/berryblitz.jpg'
 import spicedRum from '../assets/assets_cozy_tea/spiced-rum.jpg'
@@ -41,3 +40,4 @@ function FeaturedTea() {
 }
 
 export default FeaturedTea
+
