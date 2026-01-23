@@ -12,8 +12,8 @@ function App() {
     <BrowserRouter>
       <Navbar />
         <Routes>
-          <Route path="/our_mission" element={<OurMission/>} />
-          <Route path="/featuredtea" element={<FeaturedTea/>} />
+          <Route path="/our-mission" element={<OurMission/>} />
+          <Route path="/featured-tea" element={<FeaturedTea/>} />
           <Route path="/locations" element={<Locations/>} />
         </Routes>
       <Footer />
