@@ -40,4 +40,3 @@ function FeaturedTea() {
 }
 
 export default FeaturedTea
-
